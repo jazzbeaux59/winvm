@@ -1,0 +1,17 @@
+Inside Windows Server, open PowerShell as Administrator.
+
+Save the script above as:
+
+C:\PostInstall-WinServer2022.ps1
+
+Edit the variables at the top:
+
+    $StaticIP, $Gateway, $DNS → match your network.
+
+    $VirtioDrive → change if your VirtIO ISO isn’t E:\.
+
+Run it:
+
+Set-ExecutionPolicy Bypass -Scope Process -Force
+C:\PostInstall-WinServer2022.ps1
+
